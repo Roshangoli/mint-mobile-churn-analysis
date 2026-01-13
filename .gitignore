@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+data/scraped/*.csv
+data/scraped/*.json
+*.h5
+*.pkl
+*.pickle
+
+# Models
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Environment variables
+.env
+.env.local
+kaggle.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Reports
+reports/*.pdf
+
+# Logs
+*.log
+
+# Large files
+*.zip
+*.tar.gz
+
+# Visualizations (optional - comment out if you want to commit them)
+# visualizations/*.png
+# visualizations/*.jpg
+# visualizations/*.pdf
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Documentation - NO .md files
+*.md
